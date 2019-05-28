@@ -32,3 +32,11 @@ STOC 2017
 Link : https://arxiv.org/pdf/1611.00898.pdf
 
 Code :
+
+# An Empirical Evaluation of Sketching for Numerical Linear Algebra
+
+Yogesh Dahiya, Dimitris Konomis, David P. Woodruff
+
+Link : http://www.cs.cmu.edu/afs/cs/user/dwoodruf/www/dkw18.pdf
+
+Code : https://goo.gl/932E9q
