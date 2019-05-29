@@ -31,7 +31,7 @@ STOC 2017
 
 Link : https://arxiv.org/pdf/1611.00898.pdf
 
-Code :
+Code : https://github.com/magiclinux/sketching/l1lowrank
 
 # An Empirical Evaluation of Sketching for Numerical Linear Algebra
 
@@ -42,3 +42,11 @@ KDD 2018
 Link : http://www.cs.cmu.edu/afs/cs/user/dwoodruf/www/dkw18.pdf
 
 Code : https://goo.gl/932E9q
+
+# Towards a Zero-One Law for Entrywise Low Rank Approximation
+
+Zhao Song, David P. Woodruff, Peilin Zhong
+
+Link : https://arxiv.org/abs/1811.01442
+
+Code : https://github.com/magiclinux/sketching/l1lowrank
