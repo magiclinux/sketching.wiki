@@ -37,6 +37,8 @@ Code :
 
 Yogesh Dahiya, Dimitris Konomis, David P. Woodruff
 
+KDD 2018
+
 Link : http://www.cs.cmu.edu/afs/cs/user/dwoodruf/www/dkw18.pdf
 
 Code : https://goo.gl/932E9q
